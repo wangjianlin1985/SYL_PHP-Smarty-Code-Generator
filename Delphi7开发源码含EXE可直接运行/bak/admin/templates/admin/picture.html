@@ -1,0 +1,61 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>单页管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>图片展示</h3>
+    <ul class="tab1">
+      <li class="current"> <a href="picture.php?act=show"> <span>展示列表</span> </a> </li>
+      <li> <a href="picture.php?act=add"> <span>添加图片</span> </a> </li>
+    </ul>
+  </div>
+  <table id="tips" class="tb tb2">
+    <tbody>
+      <tr>
+        <th class="partition">技巧提示</th>
+      </tr>
+      <tr>
+        <td class="tipsblock"><ul id="tipslis">
+            <li>单击编辑可以增加删除图片组中的某张图片</li>
+          </ul></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <table class="tb tb2">
+      <tbody>
+        <tr class="header">
+        <th>id</th>
+        <th>图片组标题</th>
+        <th>所属分类</th>
+        <th>发布人</th>
+        <th>发布时间</th>
+        <th>点击数</th>
+        <th/>
+        <th/>
+      </tr>
+      <{section name=list loop=$piclist}>
+      <tr class="hover navlineheight">
+        <td class="td25"><{$piclist[list].prid}> </td>
+        <td class="td29"><{$piclist[list].title}> </td>
+        <td><{$piclist[list].name}> </td>
+        <td><{$piclist[list].username}> </td>
+        <td><{$piclist[list].dateline}></td>
+        <td><{$piclist[list].viewnum}> </td>
+        <td><a class="act" href="picture.php?act=edit&prid=<{$piclist[list].prid}>">编辑</a> </td>
+        <td><a class="act" href="picture.php?act=remove&prid=<{$piclist[list].prid}>">删除</a> </td>
+      </tr>
+      <{/section}>
+        
+      </tbody>
+    </table>
+    
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!--=========主体内容部分===========-->
+<!--主题内容开始-->
+
+<div id="main">
+<div class="friendlink">
+  <div class="r_navigation">
+    <div class="r_n_pic"></div>
+    您现在的位置：<a href="<{$siteurl}>"><{$sitename}> </a>&gt;&gt;<a href="friendlink.php" > 友情链接</a> </div>
+ <!-- 友情链接 -->
+      <ul>
+         <{section name=list loop=$flink}>
+            <li><a href="<{$flink[list].url}>" target="_blank"><img src="<{$flink[list].logo}>" title="<{$flink[list].name}>" /></a></li>
+         <{/section}>
+          </ul>
+          <div style="clear:both;"></div>
+  </div>
+</div>
+

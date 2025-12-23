@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>用户管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+
+  <div class="itemtitle">
+    <h3>用户管理</h3>
+  </div>
+  <table id="tips" class="tb tb2">
+    <tbody>
+      <tr>
+        <th class="partition">操作提示</th>
+      </tr>
+      <tr>
+        <td class="tipsblock"><ul id="tipslis">
+            <li>如果需要修改用户名或用户密码请单击编辑</li>
+            <li>单击删除将会删除该用户，注意：此操作不可恢复</li>
+          </ul></td>
+      </tr>
+    </tbody>
+  </table>
+  
+    <table class="tb tb2">
+      <tbody>
+        <tr class="header">
+        <th>用户名</th>
+        <th>电子邮件</th>
+        <th>最后登录</th>
+        <th>注册时间</th>
+        <th/>
+        <th/>
+      </tr>
+      <{section name=list loop=$userlist}>
+      <tr class="hover navlineheight">
+        <td class="td29"><{$userlist[list].username}> </td>
+        <td><{$userlist[list].email}> </td>
+        <td><{$userlist[list].lastlogin}> </td>
+        <td><{$userlist[list].regtime}></td>
+        <td><a class="act" href="user.php?act=edit&uid=<{$userlist[list].uid}>">编辑</a> </td>
+        <td><a class="act" href="user.php?act=remove&uid=<{$userlist[list].uid}>">删除</a> </td>
+      </tr>
+      <{/section}>
+        
+      </tbody>
+    </table>
+</div>
+</body>
+</html>

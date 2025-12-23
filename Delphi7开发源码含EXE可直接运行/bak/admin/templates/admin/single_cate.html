@@ -1,0 +1,55 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>单页分类管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>分类管理</h3>
+  </div>
+  <table id="tips" class="tb tb2">
+    <tbody>
+      <tr>
+        <th class="partition">操作提示</th>
+      </tr>
+      <tr>
+        <td class="tipsblock"><ul id="tipslis">
+            <li>此模块只允许有一级分类</li>
+            <li>单击添加分类将会进去分类的详细属性页面</li>
+          </ul></td>
+      </tr>
+    </tbody>
+  </table>
+  <table class="tb tb2">
+    <tbody>
+      <tr class="header">
+        <th>显示顺序</th>
+        <th class="td29">分类名称</th>
+        <th>分类说明</th>
+        <th/>
+      </tr>
+      
+      <{section name=sec1 loop=$cates}>
+      <tr class="hover">
+        <td class="td23"> <{$cates[sec1].displayorder}> </td>
+        <td class="td29"><div class="parentboard"> <{$cates[sec1].name}> </div></td>
+        <td><{$cates[sec1].note}></td>
+        <td><a class="act" title="编辑本版块设置" href="single_cate.php?act=edit&pid=<{$cates[sec1].catid}>">编辑</a> <a class="act" title="删除本版块及其中所有帖子" href="single_cate.php?act=remove&pid=<{$cates[sec1].catid}>">删除</a> </td>
+      </tr>
+      <{/section}>
+      <tr>
+        <td/>
+        <td colspan="3"><div> <a class="addtr" href="single_cate.php?act=add&pid=0">添加分类</a> </div></td>
+      </tr>
+      <tr>
+        <td colspan="15"><div class="fixsel"> </div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

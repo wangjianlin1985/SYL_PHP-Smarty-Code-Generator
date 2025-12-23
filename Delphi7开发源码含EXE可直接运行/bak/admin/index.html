@@ -1,0 +1,146 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0032)http://localhost/admin/index.php -->
+<HTML xmlns="http://www.w3.org/1999/xhtml"><HEAD><TITLE>管理员后台控制中心</TITLE>
+<META content=text/html;charset=utf-8 http-equiv=Content-Type>
+<META name=Copyright content="Comsenz Inc."><LINK rel=stylesheet type=text/css 
+href="css/admincp.css" media=all>
+<SCRIPT type=text/javascript src="js/jquery.js"></SCRIPT>
+
+<SCRIPT type=text/javascript>
+function fnOnTabClick(tab, title, firsttitle)
+{
+    $(".admincpnav > ul > li").removeClass("current");
+    $(tab).parent().parent().addClass("current");
+	$("#leftmenu > ul").css("display", "none");
+
+	var id = "#menu_" + title;
+    $(id).css("display", "");
+    $("#firsttitle").html(firsttitle);
+    	fnOnMenuClick($(id + " > li > a:first").get(0),"");
+    
+}
+
+  
+function fnOnMenuClick(menu, sectitle )
+{
+    $("#leftmenu > ul > li > a").removeClass("tabon");
+    $(menu).addClass("tabon");
+    m = $("#mainiframe").get(0);
+    m.src = menu.href;
+    m.focus(); 
+    $("#sectitle").html(sectitle);
+}
+
+</SCRIPT>
+
+<META name=GENERATOR content="MSHTML 8.00.7601.17573"></HEAD>
+<BODY scroll=no>
+<DIV id=minwight>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" height="100%">
+  <TBODY>
+  <TR>
+    <TD height=100 colSpan=2>
+      <DIV id=header>
+      <DIV class=logobox></DIV>
+      <DIV class=subcenterbox></DIV>
+      <DIV class=admincpbox>
+      <DIV class=admincpnav>
+      <UL>
+        <LI class=current><SPAN><A 
+        onclick="fnOnTabClick(this, 'global','全局'); return false;" 
+        href="http://localhost/admin/index.php#">全局</A></SPAN> </LI>
+        <LI><SPAN><A 
+        onclick="fnOnTabClick(this, 'picture', '图片'); return false;" 
+        href="http://localhost/admin/index.php#">图片</A></SPAN> </LI>
+        <LI><SPAN><A onclick="fnOnTabClick(this, 'article','文章'); return false;" 
+        href="http://localhost/admin/index.php#">文章</A></SPAN> </LI>
+        <LI><SPAN><A onclick="fnOnTabClick(this, 'file', '文件'); return false;" 
+        href="http://localhost/admin/index.php#">文件</A></SPAN> </LI>
+        <LI><SPAN><A onclick="fnOnTabClick(this, 'user', '用户'); return false;" 
+        href="http://localhost/admin/index.php#">用户</A></SPAN> </LI>
+        <LI><SPAN><A onclick="fnOnTabClick(this, 'exten', '扩展'); return false;" 
+        href="http://localhost/admin/index.php#">扩展</A></SPAN> </LI></UL>
+      <DIV class=uinfo>
+      <P>您好, <EM>admin</EM> [ <A 
+      href="http://localhost/admin/privilege.php?act=logout" target=_top>退出</A> 
+      ] </P>
+      <P class=btnlink><A href="http://localhost/admin/index.php" 
+      target=_blank>网站首页</A> </P></DIV></DIV>
+      <DIV class=subbar>
+      <DIV class=subbarcont><SPAN id=firsttitle>全局</SPAN>&nbsp;»&nbsp;<SPAN 
+      id=sectitle></SPAN></DIV></DIV></DIV>
+      <DIV class=bottombar><SPAN></SPAN></DIV></DIV></TD></TR>
+  <TR>
+    <TD vAlign=top width=160>
+      <DIV id=leftmenu class=menu>
+      <UL id=menu_global>
+        <LI><A hideFocus class=tabon onclick="fnOnMenuClick(this,'系统信息');" 
+        href="sysinfo.htm" target=main>系统信息</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'系统设置');" 
+        href="http://localhost/admin/setsystem.php" target=main>系统设置</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'导航菜单');" 
+        href="http://localhost/admin/navgation.php" target=main>导航菜单</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'修改管理密码');" 
+        href="http://localhost/admin/privilege.php?act=edit" 
+        target=main>修改管理密码</A> </LI></UL>
+      <UL style="DISPLAY: none" id=menu_article>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'单页分类');" 
+        href="http://localhost/admin/single_cate.php?act=show" 
+        target=main>单页分类</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'单页管理');" 
+        href="http://localhost/admin/single.php?act=show" target=main>单页管理</A> 
+        </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'文章分类');" 
+        href="http://localhost/admin/article_cate.php?act=show" 
+        target=main>文章分类</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'文章管理');" 
+        href="http://localhost/admin/article.php?act=show" target=main>文章管理</A> 
+        </LI></UL>
+      <UL style="DISPLAY: none" id=menu_picture>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'图片管理');" 
+        href="http://localhost/admin/picmanage.php" target=main>图片管理</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'图片分类');" 
+        href="http://localhost/admin/picture_cate.php?act=show" 
+        target=main>图片分类</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'图片展示');" 
+        href="http://localhost/admin/picture.php?act=show" target=main>图片展示</A> <!--<li><a href="picture.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加图片展示');">添加图片展示</a></li>--></LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'商品分类');" 
+        href="http://localhost/admin/produce_cate.php?act=show" 
+        target=main>商品分类</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'商品展示');" 
+        href="http://localhost/admin/produce.php?act=show" target=main>商品展示</A> <!-- <li><a href="produce.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加商品展示');">添加商品展示</a></li>--></LI></UL>
+      <UL style="DISPLAY: none" id=menu_file>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'文件管理');" 
+        href="http://localhost/admin/attachment.php" target=main>文件管理</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'下载分类');" 
+        href="http://localhost/admin/download_cate.php?act=show" 
+        target=main>下载分类</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'下载管理');" 
+        href="http://localhost/admin/download.php?act=show" target=main>下载管理</A> 
+<!--<li><a href="download.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加下载');">添加下载</a></li>--></LI></UL><!--<ul id="menu_job" style="display: none;">
+          <li><a href="job.php?act=show" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'招聘管理');">招聘管理</a></li>
+          <li><a href="job.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加招聘');">添加招聘</a></li>
+        </ul>-->
+      <UL style="DISPLAY: none" id=menu_user>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'用户管理');" 
+        href="http://localhost/admin/user.php?act=show" target=main>用户管理</A> 
+        </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'添加用户');" 
+        href="http://localhost/admin/user.php?act=add" target=main>添加用户</A> 
+      </LI></UL>
+      <UL style="DISPLAY: none" id=menu_exten>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'留言管理');" 
+        href="http://localhost/admin/guestbook.php?act=show" 
+        target=main>留言管理</A> </LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'招聘管理');" 
+        href="http://localhost/admin/job.php?act=show" target=main>招聘管理</A> <!--<li><a href="job.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加招聘');">添加招聘</a></li>--></LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'公告管理');" 
+        href="http://localhost/admin/announcement.php?act=show" 
+        target=main>公告管理</A> <!--<li><a href="announcement.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加公告');">添加公告</a></li>--></LI>
+        <LI><A hideFocus onclick="fnOnMenuClick(this,'友情链接');" 
+        href="http://localhost/admin/friendlink.php?act=show" 
+        target=main>友情链接</A> <!--<li><a href="friendlink.php?act=add" hidefocus="true" target="main" onClick="fnOnMenuClick(this,'添加友情链接');">添加友情链接</a></li>--></LI></UL></DIV></TD>
+    <TD vAlign=top width="100%"><IFRAME style="OVERFLOW: visible" 
+      id=mainiframe height="100%" src="sysinfo.htm" 
+      frameBorder=0 width="100%" name=main 
+scrolling=yes></IFRAME></TD></TR></TBODY></TABLE></DIV></BODY></HTML>

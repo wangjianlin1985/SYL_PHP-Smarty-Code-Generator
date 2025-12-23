@@ -1,0 +1,72 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>增加商品分类</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>增加商品分类</h3>
+  </div>
+
+  <form id="form" action="produce_cate.php?act=addok" method="post" name="form">
+  <input type="hidden" value="<{$pid}>" name="cate[pid]"/>
+  <table class="tb tb2 nobdb">
+    <tbody>
+      <tr>
+        <th class="partition" colspan="15">增加分类</th>
+      </tr>
+      <tr>
+        <td class="td27" colspan="2">分类名称:</td>
+      </tr>
+      <tr class="noborder">
+        <td class="vtop rowform"><input class="txt" type="text" value="" name="cate[name]"/>
+        </td>
+        <td class="vtop tips2"/>
+      </tr>
+     
+      <tr>
+        <td class="td27" colspan="2">封面模板:</td>
+      </tr>
+      <tr class="noborder">
+        <td class="vtop rowform"><input class="txt" type="text" value="" name="cate[covertemplate]"/>
+        </td>
+        <td class="vtop tips2">如果设置了封面模板（例如 cover.html），则点击该分类的时候将显示该封面模板。注意：封面模板中只会有该分类很少的数据，封面模板应事先放到模板所在目录</td>
+      </tr>
+      <tr>
+        <td class="td27" colspan="2">自定义模板:</td>
+      </tr>
+      <tr class="noborder">
+        <td class="vtop rowform"><input class="txt" type="text" value="" name="cate[template]"/>
+        </td>
+        <td class="vtop tips2">如果设置了自定义模板（例如 show.html），则点击该分类的时候将显示该模板，系统默认模板不再生效。注意：封面模板应事先放到模板所在目录，如不存在，将显示系统默认模板</td>
+      </tr>
+      <tr>
+        <td class="td27" colspan="2">分类说明:</td>
+      </tr>
+      <tr class="noborder">
+        <td class="vtop rowform"><textarea name="cate[note]" id="descriptionnew" class="tarea" cols="50" rows="6"></textarea>
+        </td>
+        <td class="vtop tips2"> 将显示于分类名称的后面，提供对本分类的简短描述，建议字数不超过20个。</td>
+      </tr>
+      <tr>
+        <td class="td27" colspan="2">显示顺序:</td>
+      </tr>
+      <tr class="noborder">
+        <td class="vtop rowform"><input class="txt" type="text" value="" name="cate[displayorder]"/>
+        </td>
+        <td class="vtop tips2">设置显示顺序，按照数字从小到大排列</td>
+      </tr>
+      <tr>
+        <td colspan="2"><input class="btn" type="submit" value="提交" name="settingsubmit"/>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  </form>
+  </div>
+</body>
+</html>

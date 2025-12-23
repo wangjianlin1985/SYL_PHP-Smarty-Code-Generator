@@ -1,0 +1,1968 @@
+@charset "utf-8";
+* {
+	margin: 0px;
+	padding: 0px;
+}
+a {
+	text-decoration:none;
+	color:#000000;
+}
+li {
+	list-style-type:none;
+}
+#warpper {
+	width:980px;
+	margin:0 auto;
+	font-size:12px;
+}
+/*header部分---Start*/
+#header {
+	height:70px;
+}
+.logo {
+	width:220px;
+	height:70px;
+	float:left;
+	text-indent:-9999px;
+	background: #FFFFFF url(logo.gif) center center no-repeat;
+}
+.clogin {
+	width:150px;
+	height:20px;
+	padding-left:400px;
+	margin-top:45px;
+	text-align:left;
+	float:left;
+}
+.clogin a{
+	width:40px;
+	padding:5px;
+}
+.clogin a:hover{
+	color:#993333;
+}
+.topnav {
+	height:20px;
+	padding-top:12px;
+}
+.homepage {
+	width:30px;
+	height:20px;
+	padding-left:20px;
+	background:url(home.gif) no-repeat;
+}
+.collect {
+	width:30px;
+	height:20px;
+	margin-left:10px;
+	padding-left:20px;
+	background:url(sc.gif) no-repeat;
+}
+.search {
+	margin-top:5px;
+	+margin-top:10px;
+	_margin-top:10px;
+}
+.searchinput{
+	height:18px;
+	line-height:20px;
+	background:#FFFFF;
+	border:1px solid #999999;
+}
+.searchbtn{
+	height:20px;
+	width:20px;
+	border:0;
+	cursor:pointer;
+	background:url(search.gif) center center no-repeat;
+}
+#nav {
+	height:32px;
+	background:url(nav_bg.gif) repeat-x;
+	text-align:center;
+}
+#nav ul {
+	height:32px;
+	margin:0 auto;
+	list-style-type: none;
+}
+#nav li {
+	height:32px;
+	width:100px;
+	color:#222222;
+	font: normal normal bold 14px/32px Arial, "微软雅黑", Helvetica, sans-serif;
+	overflow: hidden;
+	line-height:32px;
+	float:left;
+	display:block;
+	background:url(nav_line.gif) no-repeat right;
+}
+#nav li a:hover{
+	color:#FFFFFF;
+	height:32px;
+	width:96px;
+	font: normal normal bold 14px/32px Arial, "微软雅黑", Helvetica, sans-serif;
+	overflow: hidden;
+	line-height:32px;
+	float:left;
+	background:url(nav_red.gif) repeat-x;
+}
+.flash {
+	margin:5px 0;
+}
+/*header部分---End*/
+/* ==center_all(中部)定义开始== */
+/* --主要定义-- */
+#main_bg
+{
+    clear: both;
+}
+#main_left /* 网页中部左侧整体定义 */
+{
+    float: left;
+    width: 210px;
+}
+#main_right /* 网页中部右侧整体定义1 */
+{
+    float: right;
+    width: 100%;
+    margin-left: -210px;
+    text-align: left;
+}
+#main_right_box /* 网页中部右侧整体定义2 */
+{
+    margin-left: 215px;
+}
+#r_main /* 中部右侧定义 */
+{
+    float: right;
+    width: 200px;
+    text-align: left;
+}
+#main_box /* 中部整体定义 */
+{
+    margin: 0px;
+}
+.c_main /* 中部中间定义 */
+{
+    margin-right: 205px;
+}
+.c_mains /* 中部中间定义 */
+{
+}
+.c_main_box /* 中部中间定义 */
+{
+   
+}
+
+/* 本站新闻.r_news */
+#r_main_t
+{
+    margin-right: 302px;
+    margin-top: -1px;
+    border-top: 1px solid #fff;
+    border-left: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+.r_news
+{
+    background: url(r_news_bg.gif) #fff repeat-x top;
+}
+
+/* 书签式面板tabtitle */
+.tabtitle, .titlemouseover
+{
+    float: left;
+    font: normal normal bold 13px/21px Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+.tabtitle dl, .titlemouseover dl
+{
+    margin: 0px;
+    padding: 0px;
+    border: 2px solid #fff;
+}
+.tabtitle
+{
+    color: #666;
+    background: url(tabtitle.gif) #fff repeat-x top;
+    border-top: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+.titlemouseover
+{
+    cursor: pointer;
+    color: #c00;
+    border-left: none;
+    border-top: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #fff;
+    background: #fff;
+}
+* + html .titlemouseover
+{
+    padding-bottom: 1px;
+}
+* html #Tab0, * html #Tab1, * html #Tab2, * html #Tab3
+{
+    margin-right: -3px;
+}
+#Tab0, #Tab1, #Tab2, #Tab3
+{
+    margin-top: -3px;
+    padding: 5px;
+    border-right: 1px solid #ccc;
+    border-top: none;
+    height: auto !important;
+    height: 190px;
+    min-height: 190px;
+}
+
+
+/* 幻灯片 */
+#main_box_t
+{
+    float: right;
+    height: 199px;
+    width: 298px;
+    padding: 0px;
+    padding-top: 15px;
+}
+.c_slide, .c_slide a
+{
+    text-align: center;
+}
+
+#bimg
+{
+    filter: progid:DXImageTransform.Microsoft.Fade(duration=0.5,overlap=1.0);
+    width: 298px;
+    height: 160px;
+}
+#simg TD
+{
+    background: url({PE.SiteConfig.ApplicationPath/}si_b1.gif) no-repeat center 50%;
+    cursor: pointer;
+    text-align: center;
+}
+#simg TD.s {
+    background: url({PE.SiteConfig.ApplicationPath/}si_b2.gif) no-repeat center 50%;
+    color: #fff;
+}
+
+
+/* 站内搜索 */
+.main_search
+{
+    clear: left;
+    padding: 5px 5px 5px 70px;
+    margin-top: 5px;
+    height: auto !important;
+    height: 36px;
+    min-height: 36px;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    background: url(search.gif) #f9f9f9 no-repeat 5px center;
+}
+.main_search form
+{
+    margin: 0px;
+}
+.main_search input
+{
+    height: 15px;
+    margin: 1px;
+    vertical-align: middle;
+}
+
+.main_search a
+{
+    color: blue;
+    text-decoration: underline;
+}
+.main_search select
+{
+    height: 21px;
+    margin: 1px;
+    vertical-align: middle;
+}
+
+.c_content .main_search
+{
+    padding: 5px 5px 5px 100px;
+    border: 0px;
+    background: url(search.gif) #f9f9f9 no-repeat 20px 20px;
+}
+.c_contents .main_searchs
+{
+    padding: 5px 5px 5px 50px;
+    border: 0px;
+    background: url(search.gif) #f9f9f9 no-repeat 20px 20px;
+}
+
+/* 高级搜索 */
+.c_content .main_search_sub
+{
+    margin: 10px auto 0px auto;
+    text-align: center;
+}
+
+
+
+/* --网页中部左侧内容-- */
+/* user_box(用户登录)、left_box(左侧内容) */
+#main_left, .left_box, .left_box dl, .left_box dt, .left_box dd, .user_box, .user_box dl, .user_box dt, .user_box dd,.user_box2, .user_box2 dl .user_box2 dt, .user_box2 dd
+{
+    padding: 0px;
+    margin: 0px;
+}
+.user_box, .left_box, .user_box2
+{
+    border: 1px solid #ccc;
+}
+
+.left_box, .user_box2
+{
+    margin-top: 5px;
+}
+.user_box2
+{width:170px;}
+.user_box dt, .left_box dt, .user_box2 dt
+{
+    text-align: center;
+    font: normal normal bold 14px/120% Arial, "宋体" ,Helvetica,sans-serif;
+    color: #c00;
+    line-height: 24px;
+    border-bottom: 1px solid #ccc;
+}
+.user_box dt, .user_box2 dt
+{
+    background: url(user_tit.gif) no-repeat left top;
+}
+.left_box dt
+{
+    background: url(left_tit.gif) no-repeat left top;
+}
+.user_box dd, .left_box dd, .user_box2 dd
+{
+    background: #FCFCFC;
+    padding: 5px;
+    line-height: 150%;
+    height: auto !important;
+    height: 100px;
+    min-height: 100px;
+    color:#333333;
+}
+.user_box dd , .user_box2 dd
+{
+    text-align: center;
+}
+.Login_ajax
+{
+    text-align:center;
+}
+.usertable{ width: 180px; text-align: center; margin: 0 auto; }
+.usertable td { height: 28px;}
+
+/* --网页中部右侧内容-- */
+/* 右侧导航 */
+.r_navigation
+{
+    margin-bottom: 5px;
+    line-height: 24px;
+    border: 1px solid #ccc;
+    background: url(Channel_bg.gif) #fff repeat-x top;
+    text-align: left;
+    clear: both;
+    color: #c00;
+}
+.r_navigation a, #r_navigation:link
+{
+    font: normal normal normal 12px/24px Arial, "宋体" ,Helvetica,sans-serif;
+    text-decoration: none;
+    color: #c00;
+}
+
+.r_navigation a:hover
+{
+    color: #c00;
+    text-decoration: underline;
+}
+.r_n_pic
+{
+    float: left;
+    width: 30px;
+    height: 20px;
+    margin: 1px 0px 0px;
+    background: url(c_title.gif) no-repeat center;
+    display: block;
+}
+/* 右侧广告 */
+.r_ad
+{
+    padding: 0px;
+    margin: 0px;
+}
+.b_ad
+{
+    padding: 0px;
+    margin-bottom: 3px;
+    text-align: center;
+}
+.adright {
+    float: right;
+    border: #cdc9ca 1px solid;
+    padding: 8px 0px 0px 22px;
+    height: 80px;
+}
+/* 右侧标题与内容 */
+.r_announce dl, .r_announce dt, .r_announce dd, .r_content dl, .r_content dt, .r_content dd
+{
+    margin: 0px;
+    padding: 0px;
+}
+.r_announce, .r_content
+{
+    border: 1px solid #ccc;
+}
+.r_announce dt, .r_content dt
+{
+    background: url(r_boxtit.gif) no-repeat left top;
+    border-bottom: 1px solid #ccc;
+    color: #c00;
+    font: normal normal bold 14px/24px Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: center;
+}
+.r_announce dd, .r_content dd
+{
+    padding: 4px 5px;
+    line-height: 150%;
+    height: auto !important;
+    height: 100px;
+    min-height: 100px;
+}
+
+/* main_box(中部文章列表内容) */
+#main_box dl, #main_box dt, #main_box dd
+{
+    padding: 0px;
+    margin: 0px;
+}
+/* 中部标题与内容 */
+.c_main dl, .c_main dt, .c_main dd
+{
+    margin: 0px;
+    padding: 0px;
+}
+.c_main dl
+{
+    border: 1px solid #ccc;
+}
+.c_main dd
+{
+    border: 5px solid #fff;
+}
+.c_title
+{
+    font: normal normal bold 14px/25px Arial, "宋体" ,Helvetica,sans-serif;
+    color: #c00;
+    padding-left: 10px;
+    background: url(main_tit.gif) #fff repeat-x top;
+    border-bottom: 1px solid #ccc;
+}
+.c_title a, .c_title a:link
+{
+    font: normal normal bold 14px/25px Arial, "宋体" ,Helvetica,sans-serif;
+    text-decoration: none;
+    color: #c00;
+    padding-left: 34px;
+    background: url(c_title.gif) no-repeat 10px 2px;
+}
+.c_title a:hover
+{
+    color: #c00;
+    text-decoration: underline;
+    background: url(c_title_hover.gif) no-repeat 10px 2px;
+}
+.c_content
+{
+    padding: 5px;
+    line-height: 150%;
+    color: #808081;
+    height: auto !important;
+    height: 170px;
+    min-height: 170px;
+}
+.c_content a
+{
+    text-decoration: none;
+    color: #000;
+    font-size: 12px;
+    font-weight: normal;
+}
+.c_content a:hover
+{
+    color: #c00;
+}
+
+.c_content table
+{
+	text-align:center;
+	width:100%;
+	border-collapse: collapse;
+}
+
+.c_content_tb table
+{
+	text-align:left;
+	width:100%;
+	border-collapse: collapse;
+}
+.c_content_tb td
+{
+	vertical-align:middle;
+}
+.odd_row
+{
+	background:#e5effa;
+}
+
+.c_bot
+{
+    background: none;
+    height: 0px;
+    font-size: 0px;
+}
+/* 中部间距 */
+.c_spacing
+{
+    background: none;
+    height: 5px;
+    font-size: 0px;
+}
+.c_title .more
+{
+    float: right;
+    line-height: 18px;
+    margin-right: 10px;
+    display: block;
+}
+.c_title .more a
+{
+    text-decoration: none;
+    color: #808081;
+    font-size: 12px;
+    font-weight: normal;
+    background: none;
+}
+.c_title .more a:hover
+{
+    color: #c00;
+    background: none;
+}
+/* 中部二列c_main_two */
+.c_main_two
+{
+    float: left;
+    width: 100%;
+}
+.c_right, .c_right dl, .c_right dt, .c_right dd, .c_left, .c_left dl, .c_left dt, .c_left dd，.c_main_one, .c_main_one dl, .c_main_one dt, .c_main_one dd
+{
+    margin: 0px;
+    padding: 0px;
+}
+.c_right dl, .c_left dl, .c_main_one dl
+{
+    border: 1px solid #ccc;
+    overflow: hidden;
+}
+.c_right dd, .c_left dd, .c_main_one dd
+{
+    border: 5px solid #fff;
+}
+* html .c_main_one dd
+{
+    border: 0px;
+}
+.c_right
+{
+    float: right;
+    width: 270px;
+    display: block;
+}
+.c_left_box
+{
+    margin: 0px;
+    padding: 0px;
+}
+.c_left
+{
+    margin-right: 275px;
+    display: block;
+    clear: none;
+}
+
+/* 栏目页 */
+.childclass_main
+{
+    overflow:hidden;
+    margin-left:-5px;
+}
+* html .childclass_main
+{
+    margin-left: -10px;
+}
+/* 父栏目二列式左右循环 */
+.childclass_main_box
+{
+    float: left;
+    border: 1px solid #ccc;
+    width: 340px;
+    margin: 5px 0px 0px 5px;
+}
+* html .childclass_main_box
+{
+    width: 378px;
+}
+/* 父栏目一列式上下循环 */
+.childclass_main_box2
+{
+    margin: 0px 205px 0px 5px;
+}
+* html .childclass_main_box2
+{
+    margin: 0px 205px 0px 10px;
+}
+/* 父栏目一列式列表(显示父栏目名) */
+.childclass_main_box3
+{
+    border: 0px;
+}
+.class_title, .childclass_title, .childclass_title_border
+{
+    font: normal normal bold 14px/30px Arial, "宋体" ,Helvetica,sans-serif;
+    height: 30px;
+    background: url(Channel_bg.gif) #fff repeat-x top;
+    text-align: left;
+    color: #c00;
+    clear: none;
+}
+.class_title
+    border: 1px solid #ccc;
+}
+.childclass_title_border
+{
+    border-top: 1px solid #ccc;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+}
+.class_title a, .childclass_title a, .childclass_title_border a
+{
+    font: normal normal bold 14px/30px Arial, "宋体" ,Helvetica,sans-serif;
+    padding-left: 30px;
+    color: #c00;
+}
+.class_title a, .childclass_title a, .childclass_title_border a
+{
+    background: url(c_title.gif) no-repeat 10px 2px;
+}
+.class_title a:hover, .childclass_title a:hover, .childclass_title_border a:hover
+{
+    background: url(c_title_hover.gif) no-repeat 10px 2px;
+}
+.class_title .more, .childclass_title .more, .childclass_title_border .more
+{
+    float: right;
+    line-height: 30px;
+    margin: 0px 10px 0px 0px;
+    display: block;
+}
+.childclass_pic
+{
+    float: left;
+    width: 30px;
+    height: 30px;
+    background: url(c_title_hover.gif) no-repeat center;
+}
+.class_title .more a, .childclass_title .more a, .childclass_title_border .more a
+{
+    text-decoration: none;
+    color: #c00;
+    font-size: 12px;
+    font-weight: normal;
+    background: none;
+}
+.class_title .more a:hover, .childclass_title .more a:hover, .childclass_title_border .more a:hover
+{
+    color: #c00;
+    background: none;
+}
+
+.class_content, .childclass_content
+{
+    font: normal normal normal 12px/150% Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: left;
+    padding: 5px;
+    height: auto !important;
+    height: 182px;
+    min-height: 182px;
+}
+.class_content li, .childclass_content li
+{
+    border-bottom: 1px dotted #ccc;
+}
+.class_bot, .childclass_bot
+{
+    height: 5px;
+    background: #FCFCFC;
+}
+/* 分页 */
+.class_page
+{
+    clear: left;
+    padding: 5px;
+    margin-top: 5px;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+.class_page ul, .class_page li
+{
+    padding: 0px;
+    margin: 0px 0px 0px 10px;
+    text-align: left;
+    list-style: none;
+}
+.class_page a
+{
+    color: blue;
+    text-decoration: underline;
+}
+
+/* 内容页 */
+.c_title_text
+{
+    margin: 10px 5px;
+    text-align: center;
+    clear: both;
+    height: auto !important;
+    height: 34px;
+    min-height: 34px;
+}
+.c_title_author
+{
+    margin: 0px 10px 10px;
+    font: normal normal normal 12px/20px Arial, "宋体" ,Helvetica,sans-serif;
+    border-bottom: 1px solid #ccc;
+    overflow: hidden;
+}
+.font_left
+{
+    float: left;
+}
+.font_left span
+{
+    margin-right: 8px;
+}
+.font_right
+{
+    float: right;
+}
+.c_content_text
+{
+    font: normal normal normal 12px/150% Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: left;
+    padding: 10px;
+    height: auto !important;
+    height: 300px;
+    min-height: 300px;
+}
+.c_bot_text
+{
+    color: #508BD4;
+    font: normal normal normal 12px/20px Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: right;
+    background: #FCFCFC;
+    padding-left: 10px;
+    border-top: 1px solid #ccc;
+    height: auto !important;
+    height: 5px;
+    min-height: 5px;
+}
+/* 定义内容中的最大宽度，超过隐藏，如隐藏过大的图片 */
+.c_content_overflow
+{
+    width: 100%;
+    overflow: hidden;
+}
+/*站内连接*/
+.insidelink
+{
+	color:#0066FF;
+}
+* html .c_content_overflow
+{
+    width: 99.5%;
+}
+/* 友情链接 */
+.c_padding
+{
+    border: 1px solid #ccc;
+}
+.c_friendsite
+{
+    padding: 5px;
+}
+.c_friendsite a
+{
+    color: #333;
+    text-decoration: none;
+}
+.c_friendsite img
+{
+    width: 88px;
+    height: 31px;
+    border: 0px;
+}
+
+.c_friendsite li
+{
+    padding: 0px;
+    width: 12.4%;
+    float: left;
+    text-align: center;
+    list-style: none;
+}
+
+.c_friendsite ul, .c_friendsite li
+{
+    margin: 0;
+    padding: 0;
+}
+/* ==center_all(中部)定义结束== */
+
+/* ==bottom_all(底部)定义开始== */
+/* --网页底部-- */
+#footer {
+	clear:both;
+	background: #f8f8f8;
+}
+.info {
+	text-align:center;
+	width: 982px;
+	border-top: 1px solid #ddd;
+	border-bottom: 1px dashed #ddd;
+	height: 50px;
+	line-height: 50px;
+	color: #666;
+
+}
+.info a:hover {
+	color:#c00;
+}
+#copyright
+{
+text-align: center;
+height: 30px;
+	line-height: 30px;
+	color: #333;
+		font-family: Arial, "宋体", Helvetica, sans-serif;	
+}
+
+/* ==bottom_all(底部)使用定义结束== */
+
+/* ==通用定义== */
+.clearbox, .clearbox2
+{
+    border-top: 1px solid transparent !important;
+    margin-top: -1px !important;
+    border-top: 0px;
+    margin-top: 0px;
+    height: 0px;
+    clear: both;
+    background: none;
+    font-size: 0px;
+    visibility: hidden;
+}
+.clearbox2
+{
+    margin-right: 205px;
+    clear: left;
+}
+.clear {
+	clear: both;
+}
+
+/* 定义ul、li项目预设标记 */
+#Tab0 ul, #Tab1 ul, #Tab2 ul, #Tab3 ul, .c_main_box ul, .left_box ul, .user_box ul, .p_list_two, .c_content ul, .r_announce ul, .r_content ul, .class_content ul, .childclass_content ul, .information_new ul, .s_info_content_l ul, .special_photo_list ul, .special_class ul, .p_class_list ul, .p_shop_2 ul, .p_info_correlative ul, .s_info_correlative ul
+{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+}
+
+/* 提示信息 */
+.c_prompt
+{
+    padding: 0px;
+    margin: 0px auto;
+}
+
+
+/* ==网站首页内容显示定义开始== */
+
+/* --网站公告-- */
+/* 网站垂直公告 */
+#announce_vertical, #announce_vertical ul, #announce_vertical li
+{
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    display: block;
+}
+#announce_vertical .announce_title, #announce_vertical .announce_title a
+{
+    font: normal normal bold 13px/20px Arial, "宋体" ,Helvetica,sans-serif;
+    color: #c00;
+    text-align: center;
+}
+#announce_vertical .announce_title
+{
+    background: #eee;
+}
+.announce_text, .announce_text a
+{
+    font: normal normal normal 12px/150% Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: left;
+}
+.announce_author, .announce_time
+{
+    text-align: right;
+    color: #c00;
+}
+/* 网站横向公告 */
+#announce_crosswise, #announce_crosswise ul, #announce_crosswise li
+{
+    padding-right: 20px;
+    margin: 0px;
+    list-style: none;
+    display: inline;
+    float: left;
+    height: 20px;
+    cursor:pointer;
+}
+#announce_crosswise ul
+{
+    padding-right: 20px;
+}
+#announce_crosswise .announce_title, #announce_crosswise .announce_title a
+{
+    font: normal normal bold 12px/20px Arial, "宋体" ,Helvetica,sans-serif;
+    color: #c00;
+}
+
+marquee
+{
+    clear: none;
+    width: 500px;
+    height: 20px;
+    position: absolute;
+    left: 300px;
+    top: 50px;
+}
+
+
+/* 图片更新 */
+.p_class_list
+{
+    padding: 0px;
+    margin: 0px;
+}
+.p_class_list li
+{
+    padding: 0px;
+    margin: 5px 0px;
+    width: 24.8%;
+    float: left;
+    text-align: center;
+}
+
+/* 头条图片显示列表 */
+.imgtitle
+{
+    padding: 0px;
+    margin: 0px;
+}
+.imgtitle li
+{
+    width: 49.5%;
+    float: left;
+    border-bottom: 1px dotted #ccc;
+}
+.imgtitle img
+{
+    width: 547px;
+}
+/* 二列式图文布局 */
+.p_thumb_l
+{
+    float: left;
+    text-align: center;
+    background: #eee;
+    padding: 5px;
+}
+.p_thumb_l, .p_thumb_l li
+{
+    text-align: center;
+}
+.p_thumb_l, .p_thumb_l_pic img
+{
+    width: 250px;
+}
+.p_thumb_l_title
+{
+    margin-top: 5px;
+}
+.p_list_r
+{
+    margin-left: 175px;
+}
+.p_list_r li, .p_list_r td
+{
+    border-bottom: 1px dotted #ccc;
+}
+.p_thumb_l table
+{
+    float: left;
+}
+
+/* 二列式列表布局 */
+.p_list_two, .p_list_two li
+{
+    padding: 0px;
+    margin: 0px;
+}
+.p_list_two li
+{
+    width: 49.5%;
+    float: left;
+}
+.p_list_two li, .p_list_two td
+{
+    border-bottom: 1px dotted #ccc;
+}
+
+/* ==网站首页内容显示定义结束== */
+
+/* --整站普通图片列表标签-- */
+/* 定义缩略图外框大小，控制隐藏超出的图片内容 */
+.pe_u_thumb, .p_thumb_l_pic
+{
+    height: 120px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+/* 定义缩略图宽度，按比例缩放 */
+.pe_u_thumb, .pe_u_thumb img
+{
+    width: 160px;
+}
+/* 定义缩略图标题样式 */
+.pe_u_thumb_title
+{
+    margin: 5px 5px 5px 0px;
+    height: 16px;
+    overflow: hidden;
+    font: normal normal normal 12px/120% Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: center;
+    word-wrap: break-word;
+    word-break: keep-all;
+}
+.pe_u_thumb_title a
+{
+    color: blue;
+}
+
+.pe_u_thumb_list, .pe_u_thumb_list a
+{
+    font: normal normal normal 12px/120% Arial, "宋体" ,Helvetica,sans-serif;
+    text-align: left;
+    word-wrap: break-word;
+    word-break: keep-all;
+}
+.pe_u_thumb_list
+{
+    margin: 0px 0px 2px 5px;
+    padding: 2px;
+    border-bottom: 1px dotted #ccc;
+}
+.pe_u_thumb_list a
+{
+    padding-left: 10px;
+    background: url(List.gif) no-repeat left -2px;
+}
+/* 一列式栏目列表信息列表标题样式 */
+.p_childclass_list .pe_u_thumb_list li
+{
+    width: 100%;
+    text-align: left;
+}
+
+/* ==书签面板文章定义开始== */
+/* 二列式信息列表 */
+.information_new
+{
+    padding: 0px;
+    margin: 0px;
+}
+.information_new li
+{
+    width: 49.5%;
+    float: left;
+    border-bottom: 1px dotted #ccc;
+}
+/* 左图右信息列表 */
+.article_new
+{
+}
+.article_new .p_list_r li
+{
+    border-bottom: 1px dotted #ccc;
+}
+.article_new .p_thumb_l .pe_u_thumb_title
+{
+    height: 18px;
+    margin-bottom: 0px;
+}
+/* 三图列表 */
+/*.product_new
+{
+    padding-top: 5px;
+}
+.product_new li
+{
+    width: 33%;
+    float: left;
+    text-align: center;
+}
+.product_new .pe_u_thumb
+{
+    height: 120px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+.product_new .pe_u_thumb, .product_new .pe_u_thumb img
+{
+    width: 140px;
+}
+.product_new .pe_u_thumb_title
+{
+    margin: 5px 5px 0px 0px;
+}*/
+/* 四图列表 */
+/*.pic_new
+{
+    padding-top: 5px;
+}
+.pic_new li
+{
+    width: 25%;
+    float: left;
+    text-align: center;
+}
+.pic_new .pe_u_thumb
+{
+    height: 60px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+.pic_new .pe_u_thumb, .pic_new .pe_u_thumb img
+{
+    width: 90px;
+}
+.pic_new .pe_u_thumb_title
+{
+    margin: 5px 5px 0px 0px;
+    height: 16px;
+}*/
+/* 二列图片信息列表 */
+/*.piclist_new
+{
+    padding-top: 5px;
+}
+.piclist_new li
+{
+    width: 49%;
+	float: left;
+    border-bottom: 1px dotted #ccc;
+}
+*html .piclist_new li img
+{
+	margin-top: 5px;
+}*/
+/* 二列图片列表 */
+/*.piclist2_new
+{
+    padding-top: 5px;
+}
+.piclist2_new li
+{
+    width: 49%;
+	float: left;
+	text-align: center;
+}
+.piclist2_new .pe_u_thumb
+{
+	margin: auto;
+}*/
+/* ==书签面板文章定义结束== */
+
+.new
+{
+    float: left;
+    width: 10px;
+    height: 15px;
+    background: url(../../common1.gif) no-repeat;
+}
+
+/* 商品图片、商品名及价格定义 */
+.p_list_pic, .p_list_name, .p_list_price, .p_list_botton
+{
+	padding: 0px;
+	margin: 0px;
+}
+.p_list_pic
+{
+	margin-left: 8px;
+	width: 160px;
+	height: 120px;
+	overflow: hidden;
+	border: 1px solid #ccc;
+}
+.p_list_pic img
+{
+	width: 160px;
+}
+.p_list_name, .p_list_name a
+{
+	padding: 5px;
+	text-align: center;
+	font: normal normal normal 12px/120% Arial,"宋体",Helvetica,sans-serif;
+	color: blue;
+	height: 28px;
+	overflow: hidden;
+}
+.p_list_price
+{
+	text-align: left;
+	padding-left: 20px;
+}
+.p_list_botton, .p_list_botton img
+{
+	text-align: center;
+}
+.p_list_botton img
+{
+	margin: 2px;
+}
+
+/*==幻灯图片==*/
+#bimg
+{
+    FILTER: progid:DXImageTransform.Microsoft.Fade(duration=0.5,overlap=1.0);
+    width: 290px;
+    height: 160px;
+}
+#simg TD
+{
+    background: url(si_b1.gif) no-repeat center 50%;
+    cursor: pointer;
+    text-align: center;
+}
+#simg TD.s
+{
+    background: url(si_b2.gif) no-repeat center 50%;
+    color: #fff;
+}
+#info
+{
+}
+#spanusername
+{
+    word-spacing :1.4em;
+}
+
+/* 匿名用户投稿链接 */
+.bt_login {
+	margin: 5px 10px 5px 5px;
+	display: block;
+	width: 67px;
+	height: 23px;
+	line-height: 23px;
+	text-align: center;
+	float:left;
+	color: #718cb0;
+	background: url(bt_login.gif) center 0px no-repeat;
+	cursor: pointer;
+}
+.bt_login:hover {
+	color: #ffffff;
+	background: url(bt_login.gif) center -23px no-repeat;
+}
+/* 站内链接 */
+.insidelink
+{
+    color:Red;
+}
+ 
+ /*==书签菜单定义开始==*/
+#AdminTabs {
+    height: 24px;
+    clear: both;
+}
+#AdminTabs, #AdminTabs ul, #AdminTabs li {
+      margin: 0px;
+      padding: 0px;
+}
+/*书签右侧间隔*/
+#AdminTabs li {
+    cursor: pointer;
+    margin-right: 2px;
+    font-weight: bold;
+}
+#AdminTabs li, #AdminTabs a {
+      float: left;
+}
+/*-左背景，等同图片宽度-*/
+#AdminTabs a {
+      background:url("tableft.gif") no-repeat left top;
+      margin: 0px;
+      padding-left: 3px;
+      text-decoration: none;
+      font: normal normal normal 12px/24px Arial, "宋体" ,Helvetica,sans-serif;
+      display: block;
+      text-align: center;
+      /*_width:70px;*/
+      min-width:70px;
+}
+/*-右背景，左缩进需减去左背景缩进-*/
+#AdminTabs a span {
+      float: none;
+      display: block;
+      background: url("tabright.gif") no-repeat right top;
+      padding: 0px 8px 0px 5px;
+      color: #000;
+}
+/*-背景定位-*/
+#AdminTabs a:hover, #AdminTabs #current a {
+      background-position: 0% -24px;
+}
+#AdminTabs a:hover span, #AdminTabs #current a span {
+      background-position: 100% -24px;
+      color: #fff;
+}
+/*==书签菜单定义结束==*/
+
+/*body {
+	font: normal normal normal 12px/100% "宋体", Arial, Helvetica, sans-serif;
+	width: 982px;
+	margin: 0px auto;
+	padding: 0px;
+	background-color:#fff;
+	line-height: 150%;
+}
+input[type=text], input[type=Keyword] {
+	height: 13px;
+	margin: 1px;
+}
+* + html input[type=text] {
+	margin: 0px;
+}
+h1 {
+	margin: 0px;
+	padding: 0px;
+	background: none;
+	font: normal normal bold 20px/150% "黑体", Helvetica, sans-serif;
+	text-align: center;
+	color:#222;
+}
+dl, dt, dd, ul, li {
+	margin: 0px;
+	padding: 0px;
+}
+li {
+	list-style: none;
+}
+img {
+	border:0px
+}
+a {
+	color: #222;
+	text-decoration:none;
+}
+.clear {
+	clear: both;
+}*/
+/*==企业站点==*/
+/*--企业站点内容部分--*/
+/*--flash--*/
+.flash {
+	width: 982px;
+	margin-top: 5px;
+}
+/*--中间部分--*/
+#D_content {
+	clear: both;
+	background: url(ent_bg.gif) no-repeat left bottom;
+	height:100%;
+	overflow:hidden;
+}
+.D_left {
+	float: left;
+	width: 210px;
+        margin-bottom:5px;
+}
+.D_left dt {
+	background: url(sbanner.gif) no-repeat left bottom;
+	color:#fff;
+	font: normal normal bold 14px/40px Arial, "微软雅黑", Helvetica, sans-serif;
+	padding-left: 30px;
+	letter-spacing:5px
+}
+.D_left dt a{
+	color:#ffffff; text-decoration: none;
+}
+.D_left dt a:hover
+{
+   color:#ffffff;
+}
+.D_left li {
+	background:url(arrow01.gif) no-repeat left 7px;
+	border-bottom: 1px solid #ddd;
+	font-size: 13px;
+	font-weight: bold;
+	line-height: 30px;
+	padding-left: 45px;
+}
+.D_left li a{
+  color:#333333;
+  text-decoration: none;
+  display:block;
+}
+.D_left li a:hover {
+	text-decoration: none;
+	color:#9e0204;
+}
+.D_left li img {
+	display:none
+}
+.D_right {
+	float: right;
+	width: 760px;
+    margin-top:5px;
+	border-left: 1px solid #ddd;
+	border-right: 1px solid #ddd;
+	height: auto!important;
+	height: 400px;
+	min-height: 400px;
+}
+.D_right .r_navigation{border-left:none;}
+.D_path {
+	float:left;
+	padding-top:5px;
+}
+.Dr_title {
+	color:#9e0204;
+	font-size: 14px;
+	font-weight: bold;
+}
+.D_right dd {
+	padding:20px;
+	padding-right:20px;
+	color: #333;
+	line-height: 200%;
+}
+.D_right dd li {
+	list-style: none;
+}
+/*--2008雅蓝方案--*/
+/* 内容页 */
+.c_title_text {
+	margin: 10px 5px;
+	text-align: center;
+	clear: both;
+	height: auto !important;
+	height: 34px;
+	min-height: 34px;
+}
+.c_title_author {
+	margin: 0px 10px 10px;
+	font: normal normal normal 12px/20px Arial, "宋体", Helvetica, sans-serif;
+	border-bottom:1px solid #ddd;
+	overflow: hidden;
+}
+.font_left {
+	float: left;
+}
+.font_left span {
+	margin-right: 8px;
+	color:#333;
+}
+.font_right {
+	float: right;
+}
+.c_content_text {
+	font: normal normal normal 12px/150% Arial, "宋体", Helvetica, sans-serif;
+	text-align: left;
+	padding: 10px;
+	height: auto !important;
+	height: 300px;
+	min-height: 300px;
+}
+.c_bot_text {
+	text-align: right;
+	background: #f8f8f8;
+	padding-left: 10px;
+	border-top: 1px solid #ddd;
+	height: auto !important;
+	height: 5px;
+	min-height: 5px;
+}
+/* 定义内容中的最大宽度，超过隐藏，如隐藏过大的图片 */
+.c_content_overflow {
+	width: 100%;
+	overflow: hidden;
+}
+/*--新闻中心--*/
+.news_title 
+{
+ margin:10px 20px;
+}
+/*.news_title dt {
+	clear: both;
+	background: url(newsnavbg.gif) repeat-x;
+	height: 28px;
+	border:1px solid #cc6666;
+           
+}
+.news_title dt li {
+	float:left;
+	list-style: none;
+	line-height: 28px;
+	text-align: center;
+	font-weight:bold;
+}
+.news_title dt li.bt{width:570px;}
+.news_title dt li.rq{width:80px;}
+.news_title dt li.dj{width:50px;}*/
+.news_title li {
+	padding-left: 10px;
+	height: 28px;
+	line-height: 28px;
+	border-bottom: 1px dashed #ccc;
+	color:#aa0000;
+	background: url(icon_02.gif) no-repeat left;
+}
+.news_title li a {
+	float: left;
+	width: 550px;
+}
+.news_title li a:hover {
+	color:#993333;
+}
+.date {
+	padding-right:20px;
+}
+/*--分页--*/
+.page {
+	clear:both;
+	text-align:center;
+	padding:10px 0px;
+}
+/*--产品中心--*/
+/* 定义缩略图外框大小，控制隐藏超出的图片内容 */
+.pe_u_thumb, .p_thumb_l_pic {
+	height: 130px;
+	overflow: hidden;
+	text-align: center;
+	border: 1px solid #ccc;
+	padding:5px;
+	margin-left:15px;
+}
+/* 定义缩略图宽度，按比例缩放 */
+ .pe_u_thumb, .pe_u_thumb img {
+	height: 130px;
+	width: 200px;
+	text-align:center;
+}
+/* 定义缩略图标题样式 */
+.pe_u_thumb_title {
+	margin: 5px 5px 5px 0px;
+	height: 30px;
+	overflow: hidden;
+	font: normal normal normal 12px/150% Arial, "宋体", Helvetica, sans-serif;
+	text-align: center;
+	word-wrap: break-word;
+	word-break: keep-all;
+}
+.pe_u_thumb_title a {
+	color: #222;
+}
+.p_text {
+	margin-left:310px;
+	color:#333333;
+}
+.p_text h5 {
+	font: normal normal bold 13px/150% Arial, "宋体", Helvetica, sans-serif;
+	margin: 0px 0px 10px 0px;
+}
+.p_pic {
+	float:left;
+	background: url(aa.gif) no-repeat center top;
+	width:300px;
+	height:190px;
+}
+.p_title {
+	/*background: url(pbg2.gif) no-repeat left top;*/
+	width: 60px;
+	float: right;
+	margin-right:30px;
+	height:22px;
+	line-height:22px;
+	text-align:right;
+	color:#c00;
+    margin-bottom: 10px;
+}
+.p_title a {
+	color:#c00;
+}
+.piclist {
+	padding-left:20px;
+	padding-top:10px;
+}
+.piclist li {
+	float:left;
+	width:33%;
+	border: 1px dashed #cc;
+}
+.look_pic {
+	width:100px;
+	margin:0 auto;
+	background: url(fangdajing.gif) no-repeat center right;
+	height:20px;
+}
+.look_pic a {
+	color:#c00;
+	margin:0 auto;
+}
+/*--产品参数---*/
+/*.P_list {
+	float:right;
+	width: 240px;
+}
+.P_list span {
+	font-weight:bold;
+}
+.P_list span.color1,.P_list span.color2 {
+	color: #c00;
+}
+.P_list span.color2 {
+	font-size:14px;
+}
+
+.P_phot {
+	margin-right: 250px;
+}
+.imgBox {
+	float: left;
+	width: 530px;
+}*/
+/*--产品说明---*/
+/*.C_product {
+
+
+}
+.D_right .C_product dt {
+	padding-left:20px;
+	background:none;
+	border:none;
+	height:34px;
+	cursor:pointer;
+	background: url(tabsepbg.gif) repeat-x bottom;
+}
+.C_product dl.C_title ul {
+	height:34px;
+	margin:0px;
+	padding:0px;
+}
+.C_product dt li {
+	float:left;
+	width:117px;
+	height:25px;
+	line-height: 25px;
+	font-size: 12px;
+	background: url(tabs_common.gif) no-repeat top;
+	margin-top:8px;
+	text-align:center;
+	display:block;
+}
+.C_product dt li span {
+	display:block;
+}
+.C_product dt li.Change_on {
+	margin-top:0px;
+	background: url(tabs_on.gif) no-repeat top;
+	line-height:34px;
+	height:34px;
+	color:#c00;
+	font-size:13px;
+}
+.C_product dt li.Change_on span {
+	padding-top:0px;
+}
+.C_product dd .product {
+	padding-left:0px;
+}
+.C_product dd .product li {
+	float:left;
+	width:33%;
+	border: 1px dashed #cc;
+	background:none;
+	height:220px;
+}
+.C_content {
+	border:1px solid #ccc;
+	border-top:none;
+	margin-bottom:20px;
+	height: auto !important;
+	height: 220px;
+	min-height: 220px;
+}
+.D_right .C_product dd {
+	padding:20px 0px;
+}
+.C_content div {
+	overflow:hidden;
+        
+}
+.C_know {
+	background:none;
+	padding-left:20px;
+}
+.C_know li {
+	float:left;
+	width:45%;
+}*/
+/*--招聘中心--*/
+/*.D_right dd .joinpic {
+	margin: 0 auto;
+	height:210px;
+	width:600px;
+}
+.D_right dd .join {
+	margin: 0 auto;
+	width: 700px;
+}
+.D_right dd .join dt {
+	background: url(joinbg.gif) no-repeat left top;
+	padding-left: 105px;
+	height: 21px;
+	line-height: 21px;
+	font-weight:bold;
+	color:#222;
+}
+.D_right dd .join dd {
+	padding-left:30px;
+	padding-top:5px;
+}*/
+/*--单页模板--*/
+/*.P_content {
+	float:right;
+	width: 958px;
+	height: auto!important;
+	height: 500px;
+	min-height: 500px;
+	border: 1px solid #ddd;
+	margin: 0 auto;
+	background-color:#fff;
+}
+.P_title {
+	font-size: 22px;
+	font-weight: bold;
+	color: #c00;
+	border-bottom: 1px dashed #ddd;
+	height: 60px;
+	line-height: 60px;
+	text-align: center;
+}
+.P_text {
+	color:#333;
+	padding:30px 60px;
+	line-height:200%;
+}*/
+/*--网站地图--*/
+/*.map_menu {
+	margin: 20px;
+}
+.map_menu dt {
+	font-size: 14px;
+	font-weight: bold;
+	height: 30px;
+	line-height: 30px;
+}
+.map_menu dd {
+	height: 22px;
+	background-color:#eee;
+	line-height:22px;
+}
+.map_menu li {
+	float: left;
+	background:url(tree_line1.gif) no-repeat left center;
+	padding-left:20px;
+          padding-right:10px;
+}*/
+/*--单页模板--[关于企业]--*/
+.C_title {
+	color:#333;
+	line-height:200%;
+	padding:20px 0px 20px 10px;
+}
+/*--人才招聘--*/
+/*#EgvJob {
+	background-color:#ffffff;
+}
+.border, .TableWrap {
+	background:#FFFFFF;
+	border:1px solid #ccc;
+}
+.title, .spacingtitle, th {
+	background:#ffffff url(Images/title.gif) repeat-x scroll left top;
+	color:#c00;
+	border-bottom:1px solid #ccc;
+	height:25px;
+}
+#EgvJob .tdbg {
+	background:#ffffff;
+	color:#333333;
+	height: 100px;
+	border-bottom: 1px solid #ccc;
+}
+#EgvJob .tdbgmouseover {
+	background:#ffcccc;
+	height: 100px;
+}
+#EgvJob .tdbgleft {
+	background:#ffffff;
+}
+.P_width {
+	border:1px solid #ccc;
+	margin:0 auto;
+	width:982px;
+}
+#contentright {
+	width: 720px;
+	background: #ffffff;
+	overflow: hidden;
+}
+.user_box_right {
+	background: #ffffff;
+}
+#JobTypeChoose_ChklJobType {
+	text-align:left;
+}
+#CityList_ChkLCityChoose {
+	text-align:left;
+}*/
+
+/*--节点导航高亮背景--*/
+/*.menubox a.current{
+	color:#222;
+	background: none;
+}
+.menubox a.job_current {
+	color:#fff;
+	background: url(images/nav_red.gif) no-repeat center;
+	height: 32px;
+}
+
+td#TabTitle0{
+    border-left: 1px solid #CCC;
+}
+
+table.border{
+
+}
+table.border .tdbg{
+	background: #fff;
+}
+table.border .tdbgleft{
+	color:#444;
+	background: #eee;
+}
+table.border .tdbg{
+	color:#222;
+	background: #f8f8f8;
+}
+table.border td{
+	padding: 5px;
+}
+
+table.border .tdbgleft{
+	background: #eee;
+}
+table.border tr.tdbgleft{
+	color:#c00;
+	background: #fff;
+	font-weight:bold;
+}
+#BtnResume, #BtnBack, #BtnSave, #BtnReturn {
+background:transparent url(images/jobBtbg.gif) no-repeat scroll 0 0;
+border:0 none;
+color:#cc0000;
+font-size:13px;
+font-weight:bold;
+height:25px;
+width:86px !important;
+}*/
+
+/*-- 人才招聘 --*/
+.jobcontainer{ margin:0 auto; padding: 0px; width: 100%; border:1px solid #ccc;overflow: hidden; color:#666666; }
+.jobcontainer dt{ height: 25px; line-height: 25px; border-bottom: 1px solid #ccc; padding-left: 5px; font-size: 13px; color: #c00; font-weight: bold;}
+.jtitle1 {float: left; width: 580px; text-align: center;}
+.jtitle2 {float: right; width: 135px; text-align: center;}
+.jobcontainer dd{padding: 5px 15px;}
+
+.jobtitle, .jobname { font-size: 14px; font-weight:bold; float: left; height: 28px; line-height: 28px; clear:both; overflow:hidden;}
+.jobname{color:#c00; height: 25px; line-height: 25px;}
+.jobtitle a:hover{ color:#996633;;}
+.jobtitle span{font-size:12px; font-weight:normal; color:#666666;}
+.jobinfolist{ width: 100%; height: auto; overflow:hidden; margin-bottom: 5px; border-bottom: 1px dashed #ccc;}
+.postcontent{ float: left; width: 590px;  border-right: 1px solid #ddd; margin-bottom: 5px;}
+.comcontent{float:left; width:550px;}
+#LblOrganizationName,#LblJobName{ font-size: 14px; color:#996633; font-weight:bold; float: left; height: 30px; line-height: 30px; background:none;}
+.postapply{float: right; width: 135px; text-align: center; padding-top: 20px;}
+.postapply li{ height: 30px; line-height: 30px;}
+.postapply li span{ padding-left: 15px;}
+.details1{ clear: both;}
+.details1 span{font-weight:bold; color:#333333;}
+
+.joblb{float: right; background:url(images/jobbutton1.gif) center no-repeat; height: 30px; line-height: 30px;width:100px; text-align:center; color:#c00;}
+.joblb a, .joblb a:hover{ text-decoration: none; color:#c00;}
+.jobinfo{ clear: both;width: 100%; border-top: 2px solid #f66; border-bottom: 2px solid #f66; height: auto; overflow:hidden;}
+.jobinfo li{width:80px; float: left; height: 28px; line-height: 28px; list-style:none; padding-left: 10px; overflow:hidden;}
+.jobinfo li.gray{ background:#f9f9f9; font-weight: bold;}
+
+.information{ clear: both; margin: 20px 0px; }
+.information span{color:#333333; font-weight:bold;}
+.companyinfo{ padding-top: 10px; border-top: 1px dashed #ccc;}
+
+.rt{width:92%; margin: 0 auto; border: 0;}
+.jobpage{padding:20px 0px; text-align: center;}
+
+.tdtitle{font-size:14px; color:#c00; font-weight:bold;}

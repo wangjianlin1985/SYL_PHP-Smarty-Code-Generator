@@ -1,0 +1,79 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>下载管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+<script language="javascript">
+function OpenDialog(url)
+{
+       return window.showModalDialog(url,window, "DialogWidth:450px;DialogHeight:450px;help:no;status:no");
+}
+</script>
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>下载管理</h3>
+    <ul class="tab1">
+      <li> <a href="download.php?act=show"> <span>下载列表</span> </a> </li>
+      <li class="current"> <a href="download.php?act=add"> <span>添加下载</span> </a> </li>
+    </ul>
+  </div>
+  <form id="form" action="download.php?act=addok" method="post" name="form">
+    <table class="tb tb2">
+      <tbody>
+        <tr>
+          <td class="td27" colspan="2">文件名称:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" name="down[title]"/>
+       </td>
+          <td class="vtop tips2">填写下载文件的名字，这个名字将显示在下载列表</td>
+        </tr>
+        <tr>
+          <td class="td27" colspan="2">选择文件:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" id="downfile" name="downfile"/><input type="button" class="btn" value="选择" onclick="OpenDialog('open_onefile.php')"/>
+       </td>
+          <td class="vtop tips2">选择你要提供下载的文件，不允许为空</td>
+        </tr>
+        <tr>
+          <td class="td27" colspan="2">所属分类:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><select name="down[catid]">
+              <{section name=cates loop=$downcatelist}>
+              <option 
+              value="<{$downcatelist[cates].catid}>"><{$downcatelist[cates].name}>
+              </option>
+              <{/section}>
+            </select>          </td>
+          <td class="vtop tips2">该下载文件所在的分类</td>
+        </tr>
+        <tr>
+          <td class="td27" colspan="2">显示顺序:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" value="" name="down[displayorder]"/>          </td>
+          <td class="vtop tips2">数值越大越往后，建议不要超过250</td>
+        </tr>
+        
+        <tr>
+        <td class="td27" colspan="2">下载说明:</td>
+      </tr>
+      <tr class="noborder">
+        <td colspan="2" ><textarea name="down[note]" rows="10" cols="50"></textarea>
+        </td>
+        </tr>
+        <tr>
+          <td colspan="2"><input class="btn" type="submit" value="提交" name="submit"/>          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+</div>
+</body>
+</html>

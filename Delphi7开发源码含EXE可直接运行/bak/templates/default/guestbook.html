@@ -1,0 +1,78 @@
+<!--=========主体内容部分===========-->
+  <!--主题内容开始-->
+  <div id="main">
+    <div class="right">
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}></a>&gt;&gt;<a href="<{$pageurl}>" target="_self">留言列表</a>&nbsp;&nbsp;<a href="guestbook.php?act=add" target="_self">[写新留言]</a></div>
+      <!--<div class="c_cont">--> 
+      <!-- 人才招聘信息开始 -->
+		<div class="guest-list"> <{section name=list loop=$booklist}>
+      <li>
+        <div class="guest-title"><span class="title-name"><{$booklist[list].title}></span>[<{$booklist[list].postdate}>]</div>
+        <div class="guest-cont"><{$booklist[list].message}>
+          <{if $booklist[list].repeat != ''}>
+          <div class="repeat">
+            <div class="admin-repeat">管理员回复：</div>
+            <div class="repeat-cont"><{$booklist[list].repeat}></div>
+          </div>
+          <{/if}> </div>
+        <div class="write-message"><a href="guestbook.php?act=add">发表新留言</a></div>
+      </li>
+      <{/section}> </div>
+      <!--分页-->
+    <{$pages}>
+      <!--</div>-->
+    </div>
+    
+ <div class="left_box"> 
+        <dl> 
+          <dt>用户中心</dt> 
+          <dd id="userinfo"> 
+          <{if $is_login eq 1}>
+          
+            <{include_php file="ucenter.php"}>
+            <{else}>
+          <form id="ajaxform" name="form" method="post" action="user.php?act=loginok">
+      <table width="100%" border="0">
+        <tr>
+          <td>用户名：</td>
+          <td colspan="2"><input type="text" name="username"/></td>
+        </tr>
+        <tr>
+          <td>密 码：</td>
+          <td colspan="2"><input type="password" name="password" /></td>
+        </tr>
+        <tr>
+          <td>验证码：</td>
+          <td><input type="text" id="login_code" name="login_code" class="code"/></td>
+          <td><img src="<{$web_url}>code.php" width="68" height="20" border="1" onclick="this.src+='?'+Math.floor(Math.random()*10);" title="点击换一个" style="cursor: pointer;" /></td>
+        </tr>
+        <tr>
+          <td class="form-text">cookies:</td>
+          <td colspan="2"><select name="cooktime" size="1" id="ajaxcookies">
+              <option value="0">不保存</option>
+              <option value="1">一天</option>
+              <option value="30">一个月</option>
+              <option value="365">一年</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" align="center">
+            <input type="submit" class="buttom" value="登录" />
+            </td>
+        </tr>
+      </table>
+    </form>
+            
+            <{/if}>
+            
+           </dd> 
+        </dl> 
+    </div> 
+    <div class="clearbox"></div>
+  </div>
+
+
+

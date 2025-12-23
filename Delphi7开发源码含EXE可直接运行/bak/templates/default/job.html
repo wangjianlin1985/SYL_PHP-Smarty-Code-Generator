@@ -1,0 +1,94 @@
+<!--=========主体内容部分===========-->
+  <!--主题内容开始-->
+  <div id="main">
+    <div class="right">
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}> </a>&gt;&gt;<a href="<{$pageurl}>" > <{$pagename}></a> </div>
+      <div class="c_cont"> 
+      <!-- 人才招聘信息开始 -->
+		<dl>
+          <{section name=list loop=$joblist}>
+            <dd>
+
+              <div class="jobtitle"><span id="LblJobName"><{$joblist[list].jobtitle}></span> </div>
+              <div class="jobinfo">
+                <ul>
+                  <li class="gray">招聘人数：</li>
+                  <li><span id="LblInceptCount"><{$joblist[list].count}></span>人</li>
+                  <li class="gray">学历要求：</li>
+                  <li><span id="LblDegreeDemand"><{$joblist[list].academic}></span></li>
+                  <li class="gray">工作经验：</li>
+                  <li><span id="LblWorkExperience"><{$joblist[list].experience}></span></li>
+                  <li class="gray">工作地点：</li>
+                  <li><span id="LblWorkPlace"><{$joblist[list].address}></span></li>
+                  <li class="gray">职位状态：</li>
+                  <li><span id="LblStatus"><{$joblist[list].jobstate}></span></li>
+                  <li class="gray">发布日期：</li>
+                  <li><span id="LblReleaseDate"><{$joblist[list].postdate}></span></li>
+                </ul>
+              </div>
+              <div class="information"> <span>职位描述：</span><br>
+               <{$joblist[list].content}> </div>
+               
+            </dd>
+            <{/section}>
+		</dl>
+      </div>
+    </div>
+    
+
+    <div class="left_box"> 
+        <dl> 
+          <dt>用户中心</dt> 
+          <dd id="userinfo"> 
+          <{if $is_login eq 1}>
+          
+            <{include_php file="ucenter.php"}>
+            <{else}>
+          <form id="ajaxform" name="form" method="post" action="user.php?act=loginok">
+      <table width="100%" border="0">
+        <tr>
+          <td>用户名：</td>
+          <td colspan="2"><input type="text" name="username"/></td>
+        </tr>
+        <tr>
+          <td>密 码：</td>
+          <td colspan="2"><input type="password" name="password" /></td>
+        </tr>
+        <tr>
+          <td>验证码：</td>
+          <td><input type="text" id="login_code" name="login_code" class="code"/></td>
+          <td><img src="<{$web_url}>code.php" width="68" height="20" border="1" onclick="this.src+='?'+Math.floor(Math.random()*10);" title="点击换一个" style="cursor: pointer;" /></td>
+        </tr>
+        <tr>
+          <td class="form-text">cookies:</td>
+          <td colspan="2"><select name="cooktime" size="1" id="ajaxcookies">
+              <option value="0">不保存</option>
+              <option value="1">一天</option>
+              <option value="30">一个月</option>
+              <option value="365">一年</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" align="center">
+            <input type="submit" class="buttom" value="登录" />
+            </td>
+        </tr>
+      </table>
+    </form>
+            
+            <{/if}>
+            
+           </dd> 
+        </dl> 
+    </div> 
+    
+    <div class="clearbox"></div>
+  </div>
+
+
+
+ 
+

@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>选取图片</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+<script language="javascript">
+function js_do(val)
+{
+window.returnValue=val;
+window.opener.document.form.<{$txtName}>.value=val;
+window.close();
+}
+</script>
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+
+    <table class="tb tb2">
+      <tbody>
+        <tr class="header">
+          <th>图片名</th>
+          <th>目录</th>
+        </tr>
+        <{section name=pic loop=$piclist}>
+        <tr class="hover">
+          </td>
+          <td class="td29"><a href="#" onclick="js_do('<{$piclist[pic].thumbpath}>/<{$piclist[pic].thumb_name}>')"><{$piclist[pic].thumb_name}></a>
+          </td>
+          <td><{$piclist[pic].thumbpath}></td>
+          </td>
+        </tr>
+        <{/section}>
+      </tbody>
+    </table>
+</div>
+</body>
+</html>

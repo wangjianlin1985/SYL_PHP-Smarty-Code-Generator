@@ -1,0 +1,28 @@
+
+  <!--主题内容开始-->
+  <div id="main">
+    <div class="right">
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}> </a>&gt;&gt;<a href="<{$pageurl}>" > <{$pagename}></a> </div>
+      <div class="c_cont"> 
+      <h2><{$title}></h2>
+      <div class="newsinfo"> <span>时间: <{$dateline}></span>  <span>作者: <{$username}></span> <span>点击: <{$viewnum}> 次</span> </div>　
+      <{$content}>　
+      </div>
+    </div>
+    <div class="left_box"> 
+        <dl> 
+          <dt>热门文章</dt> 
+          <dd> 
+          <ul>
+          <{section name=list loop=$artlist}>
+            <li><a href="<{$artlist[list].sysurl}>"><{$artlist[list].title}></a></li>
+          <{/section}>
+          </ul>
+              </dd> 
+        </dl> 
+      </div> 
+    <div class="clearbox"></div>
+  </div>
+  

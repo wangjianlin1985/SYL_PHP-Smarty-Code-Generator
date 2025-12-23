@@ -1,0 +1,56 @@
+  <!--=========主体内容部分===========-->
+<div id="main">
+    <div class="right">
+      <!-- 网站位置导航信息开始 -->
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{if $parcateurl eq ''}><{$siteurl}><{else}><{$parcateurl}><{/if}>">
+        <{if $parcatename eq ''}><{$sitename}><{else}><{$parcatename}><{/if}></a>&gt;&gt;<a href="<{$oneselfurl}>" target="_self"><{$oneselfname}></a></div>
+      <!-- 网站位置导航信息结束 -->
+      <!-- 右侧一列开始 -->
+      <!--<div class="c_cont">-->
+      <div class="product">
+      <ul>
+      <{section name=list loop=$allpro}>
+        <li>
+          <div class="pro_thumb"><a href="<{$allpro[list].sysurl}>" title="<{$allpro[list].title}>"><img src="<{$allpro[list].coverpic}>" border="0" width="200" height="130"></a></div>
+          <div class="pro_thumb_title">
+          <h2><a href="<{$allpro[list].sysurl}>" target="_blank"><{$allpro[list].title}></a></h2>
+          <p><{$allpro[list].note}></p>
+          </div>
+        </li>
+        <{/section}>
+        
+        
+        </ul>
+      </div>
+       <{$pages}>
+      <!-- 右侧一列结束 -->
+    </div>
+    <!--</div>-->
+    <div class="left">
+      <dl>
+      <{if $cates|@count neq 0}>
+        <dt><{$oneselfname}></dt>
+        <dd>
+          <ul>
+          <{section name=list loop=$cates}>
+            <li><a href="<{$cates[list].sysurl}>"><{$cates[list].name}></a></li>
+          <{/section}>
+          </ul>
+        </dd>
+        <{/if}>
+        <dt>最新商品</dt>
+        <dd>
+          <ul>
+          <{section name=list loop=$newpro}>
+            <li><a href="<{$newpro[list].sysurl}>"><{$newpro[list].title}></a></li>
+          <{/section}>
+          </ul>
+        </dd>
+      </dl>
+    </div>
+    <div class="clearbox"></div>
+  </div>
+ <!--=========页脚部分===========-->
+ 

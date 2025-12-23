@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>公告管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+
+  <div class="itemtitle">
+    <h3>公告管理</h3>
+    <ul class="tab1">
+      <li class="current"> <a href="announcement.php?act=show"> <span>公告列表</span> </a> </li>
+      <li> <a href="announcement.php?act=add"> <span>添加公告</span> </a> </li>
+    </ul>
+  </div>
+  <table id="tips" class="tb tb2">
+    <tbody>
+      <tr>
+        <th class="partition">技巧提示</th>
+      </tr>
+      <tr>
+        <td class="tipsblock"><ul id="tipslis">
+            <li>单击编辑可以修改公告内容</li>
+            <li>单击删除可以删除此公告，注意：此操作不可恢复</li>
+          </ul></td>
+      </tr>
+    </tbody>
+  </table>
+  
+    <table class="tb tb2">
+      <tbody>
+        <tr class="header">
+        <th>公告标题</th>
+        <th>公告内容</th>
+        <th>排列顺序</th>
+        <th>发布时间</th>
+        <th/>
+        <th/>
+      </tr>
+      <{section name=list loop=$annolist}>
+      <tr class="hover navlineheight">
+        <td class="td29"><{$annolist[list].title}> </td>
+        <td><{$annolist[list].message}> </td>
+        <td><{$annolist[list].displayorder}> </td>
+        <td><{$annolist[list].postdate}></td>
+        <td><a class="act" href="announcement.php?act=edit&id=<{$annolist[list].id}>">编辑</a> </td>
+        <td><a class="act" href="announcement.php?act=remove&id=<{$annolist[list].id}>">删除</a> </td>
+      </tr>
+      <{/section}>
+        
+      </tbody>
+    </table>
+</div>
+</body>
+</html>

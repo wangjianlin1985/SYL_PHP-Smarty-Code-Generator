@@ -1,0 +1,37 @@
+
+  <!--=========主体内容部分===========-->
+  <div id="main">
+    <div class="right">
+      <!-- 网站位置导航信息开始 -->
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}></a>&gt;&gt;<a href="" target="_self"><{$pagename}></a></div>
+      <!-- 网站位置导航信息结束 -->
+      <!-- 右侧一列开始 -->
+      <div class="news_title">
+        <ul>
+        <{section name=list loop=$news}>
+          <li><a href="<{$news[list].sysurl}>" title="<{$news[list].title}>"><{$news[list].title}></a><span class="date">[<{$news[list].dateline}>]</span>[<{$news[list].viewnum}>]</li>
+        <{/section}>
+        </ul>
+      </div>
+      <!--分页-->
+        <{$pages}>
+      <!-- 右侧一列结束 -->
+    </div>
+    <div class="left">
+      <dl>
+        <dt><{$pagename}></dt>
+        <dd>
+          <ul>
+          <{section name=list loop=$cates}>
+            <li><a href="<{$cates[list].sysurl}>"><{$cates[list].name}></a></li>
+          <{/section}>
+          </ul>
+        </dd>
+      </dl>
+    </div>
+    <div class="clearbox"></div>
+  </div>
+  <!--=========页脚部分===========-->
+ 

@@ -1,0 +1,52 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>用户管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>修改用户</h3>
+  </div>
+
+
+    <form id="form" action="user.php?act=editok" method="post" name="form">
+     <input type="hidden" value="<{$uid}>" name="user[uid]" />
+    <table class="tb tb2">
+      <tbody>
+        <tr>
+          <td class="td27" colspan="2">用户名:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" value="" name="user[username]"/>          </td>
+          <td class="vtop tips2">如果不需要修改请不要填写</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">用户密码:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="password" value="" name="user[password]"/>          </td>
+          <td class="vtop tips2">如果不需要修改密码请不要填写</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">电子邮件:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" value="<{$email}>" name="user[email]"/>          </td>
+          <td class="vtop tips2">如果不需要修改电子邮件请不要填写</td>
+        </tr>
+        <tr>
+          <td colspan="2"><input class="btn" type="submit" value="提交" name="submit"/>          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+
+</div>
+</body>
+</html>

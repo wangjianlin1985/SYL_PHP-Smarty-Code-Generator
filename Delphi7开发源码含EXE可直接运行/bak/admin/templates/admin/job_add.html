@@ -1,0 +1,134 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>招聘管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="<{$web_url}>include/js/jquery.js"></script>
+<script type="text/javascript" src="<{$web_url}>include/editor/xheditor.js"></script>
+<script type="text/javascript">
+function ucount(id,input)
+{
+	$(input).attr('value',id);
+	return true;
+}
+</script>
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>招聘管理</h3>
+    <ul class="tab1">
+      <li> <a href="job.php?act=show"> <span>招聘列表</span> </a> </li>
+      <li class="current"> <a href="job.php?act=add"> <span>添加招聘</span> </a> </li>
+    </ul>
+  </div>
+  <table id="tips" class="tb tb2">
+    <tbody>
+      <tr>
+        <th class="partition">技巧提示</th>
+      </tr>
+      <tr>
+        <td class="tipsblock"><ul id="tipslis">
+            <li>单击表单后面的选项，可以方便的把值填入表单</li>
+            <li>如果后面没有满意的选项，您也可以自己填写</li>
+          </ul></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <form id="form" action="job.php?act=addok" method="post" name="form">
+    <table class="tb tb2">
+      <tbody>
+        <tr>
+          <td class="td27" colspan="2">职位名称:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" value="" name="job[jobtitle]"/>          </td>
+          <td class="vtop tips2">需要招聘的职位名</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">招聘人数:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" id="usercount" value="" name="job[count]"/>          </td>
+          <td class="vtop tips2">[
+			<a href="#" onclick="ucount('1','#usercount')">1人</a>
+			<a href="#" onclick="ucount('10','#usercount')">10人</a>
+			<a href="#" onclick="ucount('30','#usercount')">30人</a>
+			<a href="#" onclick="ucount('不限','#usercount')">不限</a>
+			]</td>
+        </tr>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">学历要求:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" id="academic" value="" name="job[academic]"/>          </td>
+          <td class="vtop tips2">[
+			<a href="#" onclick="ucount('专科','#academic')">中专</a>
+            <a href="#" onclick="ucount('大专','#academic')">大专</a>
+            <a href="#" onclick="ucount('本科','#academic')">本科</a>
+            <a href="#" onclick="ucount('硕士','#academic')">硕士</a>
+			<a href="#" onclick="ucount('不限','#academic')">不限</a>
+			]</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">工作经验:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" id="experience" value="" name="job[experience]"/>          </td>
+          <td class="vtop tips2">[
+			<a href="#" onclick="ucount('至少一年工作经验','#experience')">至少一年工作经验</a>
+			<a href="#" onclick="ucount('不少于两年工作经验','#experience')">不少于两年工作经验</a>
+            <a href="#" onclick="ucount('不限','#experience')">不限</a>
+			]</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">工作地点:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><input class="txt" type="text" id="jobaddress" value="" name="job[address]"/>          </td>
+          <td class="vtop tips2">[
+			<a href="#" onclick="ucount('北京','#jobaddress')">北京</a>
+			<a href="#" onclick="ucount('上海','#jobaddress')">上海</a>
+            <a href="#" onclick="ucount('深圳','#jobaddress')">深圳</a>
+			]</td>
+        </tr>
+        
+        <tr>
+          <td class="td27" colspan="2">招聘状态:</td>
+        </tr>
+        <tr class="noborder">
+          <td class="vtop rowform"><ul>
+              <li><input class="radio checked" type="radio" checked="" value="1" name="job[jobstate]"/>
+              招聘中
+              </li>
+              <li>
+                <input class="radio" type="radio" value="0" name="job[jobstate]"/>
+                已结束 </li>
+            </ul>          </td>
+          <td class="vtop tips2">招聘状态将直接影响到简历的投递情况</td>
+        </tr>
+        
+        <tr>
+        <td class="td27" colspan="2">职位要求:</td>
+      </tr>
+      <tr class="noborder">
+        <td colspan="2" ><textarea name="job[content]" class="xheditor" rows="15" cols="80"></textarea>
+        </td>
+        </tr>
+        <tr>
+          <td colspan="2"><input class="btn" type="submit" value="提交" name="submit"/>          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+</div>
+</body>
+</html>

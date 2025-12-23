@@ -1,0 +1,24 @@
+
+  <!--主题内容开始-->
+  <div id="main">
+    <div class="right">
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}> </a>&gt;&gt;<a href="" > <{$pagename}></a> </div>
+      <div class="c_cont"> 　<{$content}>　</div>
+    </div>
+    <div class="left">
+      <dl>
+        <dt><{$catename}></dt>
+        <dd>
+          <ul>
+          <{section name=list loop=$allsin}>
+            <li><a href="<{$allsin[list].sysurl}>" <{if $allsin[list].target eq 1}>target="_blank"<{else}>target="_self"<{/if}> title="<{$allsin[list].title}>"><{$allsin[list].title}></a></li>
+          <{/section}>
+          </ul>
+        </dd>
+      </dl>
+    </div>
+    <div class="clearbox"></div>
+  </div>
+  

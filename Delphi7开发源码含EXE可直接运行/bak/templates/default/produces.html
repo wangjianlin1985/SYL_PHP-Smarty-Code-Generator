@@ -1,0 +1,44 @@
+  <!--=========主体内容部分===========-->
+<div id="main">
+    <div class="right">
+      <!-- 网站位置导航信息开始 -->
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{if $parcateurl eq ''}><{$siteurl}><{else}><{$parcateurl}><{/if}>">
+        <{if $parcatename eq ''}><{$sitename}><{else}><{$parcatename}><{/if}></a>&gt;&gt;<a href="<{$oneselfurl}>" target="_self"><{$oneselfname}></a></div>
+      <!-- 网站位置导航信息结束 -->
+      <!-- 右侧一列开始 -->
+      <div class="product">
+      <div class="viewbox">
+      	<h2><{$pro_title}></h2>
+        
+      	<div class="textview">
+        <p>发布人：<span></span></p>
+        <p>发布时间：<span><{$pro_dateline}></span></p>
+        <p>人气：<span><{$pro_viewnum}></span></p>
+        </div>
+      	<div class="picview"><img src="<{$pro_coverpic}>" width="200" height="150" /></div>
+      </div>
+      <div class="labetitle"><span>详细信息</span></div>
+      <div class="procontent"> <{$pro_content}></div>
+        
+      </div>
+       <div class="p_more"></div>
+      
+      <!-- 右侧一列结束 -->
+    </div>
+    <div class="left">
+      <dl>
+        <dt>最新产品</dt>
+        <dd>
+          <ul>
+            <{section name=list loop=$newpro}>
+            <li><a href="<{$newpro[list].sysurl}>"><{$newpro[list].title}></a></li>
+          <{/section}>
+          </ul>
+        </dd>
+      </dl>
+    </div>
+    <div class="clearbox"></div>
+  </div>
+ <!--=========页脚部分===========-->

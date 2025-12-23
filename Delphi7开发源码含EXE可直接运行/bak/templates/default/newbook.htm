@@ -1,0 +1,85 @@
+
+  <!--=========主体内容部分===========-->
+  <div id="main">
+    <div class="right">
+      <!-- 网站位置导航信息开始 -->
+      <div class="r_navigation">
+        <div class="r_n_pic"></div>
+        您现在的位置：<a href="<{$siteurl}>"><{$sitename}></a>&gt;&gt;<a href="#" target="_self">填写留言</a></div>
+      <!-- 网站位置导航信息结束 -->
+      <!-- 右侧一列开始 -->
+      <div class="guest-list">
+        <form id="form2" name="form2" method="post" action="guestbook.php?act=addok">
+          <label>您的姓名：</label>
+            <input type="text" name="book[username]" id="username" />
+          <br />
+          <label>您的Email：</label>
+            <input type="text" name="book[email]" id="email" />
+          <br />
+          <label>留言标题：</label>
+            <input type="text" name="book[title]" id="title" />
+          <br />
+          <label>留言内容：</label>
+            <textarea name="book[content]" cols="50" rows="10" style="font-size:12px;"></textarea>
+          <br />
+          <label>
+          <input type="submit" name="submit" class="btn" id="button" value="提交" />
+          </label>
+          <label>
+          <input type="reset" name="reset" class="btn" id="button2" value="重置" />
+          </label>
+        </form>
+      </div>
+      
+      <!-- 右侧一列结束 -->
+    </div>
+     <div class="left_box"> 
+        <dl> 
+          <dt>用户中心</dt> 
+          <dd id="userinfo"> 
+          <{if $is_login eq 1}>
+          
+            <{include_php file="ucenter.php"}>
+            <{else}>
+          <form id="ajaxform" name="form" method="post" action="user.php?act=loginok">
+      <table width="100%" border="0">
+        <tr>
+          <td>用户名：</td>
+          <td colspan="2"><input type="text" name="username"/></td>
+        </tr>
+        <tr>
+          <td>密 码：</td>
+          <td colspan="2"><input type="password" name="password" /></td>
+        </tr>
+        <tr>
+          <td>验证码：</td>
+          <td><input type="text" id="login_code" name="login_code" class="code"/></td>
+          <td><img src="<{$web_url}>code.php" width="68" height="20" border="1" onclick="this.src+='?'+Math.floor(Math.random()*10);" title="点击换一个" style="cursor: pointer;" /></td>
+        </tr>
+        <tr>
+          <td class="form-text">cookies:</td>
+          <td colspan="2"><select name="cooktime" size="1" id="ajaxcookies">
+              <option value="0">不保存</option>
+              <option value="1">一天</option>
+              <option value="30">一个月</option>
+              <option value="365">一年</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" align="center">
+            <input type="submit" class="buttom" value="登录" />
+            </td>
+        </tr>
+      </table>
+    </form>
+            
+            <{/if}>
+            
+           </dd> 
+        </dl> 
+    </div> 
+    <div class="clearbox"></div>
+  </div>
+  <!--=========页脚部分===========-->
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>留言管理</title>
+<link href="<{$css_root}>images/admincp.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="<{$web_url}>include/js/jquery.js"></script>
+<script type="text/javascript" src="<{$web_url}>include/editor/xheditor.js"></script>
+</head>
+<body>
+<div id="append_parent"/>
+<div id="cpcontainer" class="container">
+  <div class="itemtitle">
+    <h3>回复留言</h3>
+    <ul class="tab1">
+    <li> <a href="guestbook.php?act=show"> <span>留言列表</span> </a> </li>
+    </ul>
+  </div>
+
+
+    <form id="form" action="guestbook.php?act=repeatok" method="post" name="form">
+     <input type="hidden" value="<{$mid}>" name="book[mid]" />
+    <table class="tb tb2">
+      <tbody>
+        <tr>
+        <td class="td27" colspan="2">留言内容:</td>
+      </tr>
+      <tr class="noborder">
+        <td colspan="2" ><textarea name="book[message]" class="xheditor-simple" rows="15" cols="60"><{$message}></textarea>
+        </td>
+        </tr>
+        
+        <tr>
+        <td class="td27" colspan="2">回复留言:</td>
+      </tr>
+      <tr class="noborder">
+        <td colspan="2" ><textarea name="book[repeat]" class="xheditor-simple" rows="15" cols="60"><{$repeat}></textarea>
+        </td>
+        </tr>
+        <tr>
+          <td colspan="2"><input class="btn" type="submit" value="提交" name="submit"/>          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+
+</div>
+</body>
+</html>
